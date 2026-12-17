@@ -6,7 +6,7 @@ import re
 
 # 1. إعداد مفتاح Gemini API (واجهة برمجة تطبيقات جيميني) من الأسرار المحفوظة في جيت هب
 genai.configure(api_key=os.environ["GEMINI_API_KEY"])
-model = genai.GenerativeModel("gemini-2.5-flash")
+model = genai.GenerativeModel("gemini-3.5-flash-lite")
 
 # 2. مصادر أخبار التكنولوجيا والذكاء الاصطناعي (روابط RSS)
 RSS_FEEDS = [
